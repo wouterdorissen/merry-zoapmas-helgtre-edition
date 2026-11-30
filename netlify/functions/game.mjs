@@ -1,6 +1,6 @@
 import { getStore } from '@netlify/blobs';
 
-const headers={'content-type':'application/json','cache-control':'no-store'},KEY='helgtre-main-v8',LEADER_HASH='a615d70370c2acf59dd4af9d169907820d1a0e92b46c9a8e74fbe61c658ee663',clean=s=>String(s||'').trim().slice(0,60),now=()=>Date.now();
+const headers={'content-type':'application/json','cache-control':'no-store'},KEY='helgtre-main-v8',LEADER_HASH='57b489ee604a78fabfd9d0b22130d3bcffc1b7c6bdb1a08251f4f48c82368bed',clean=s=>String(s||'').trim().slice(0,60),now=()=>Date.now();
 const stages=[
  {id:'start',time:'ten laatste 18u00',name:'Startlocatie',hint:'Vertrek op tijd en volg het kompas. Je moet uiterlijk om 18u op deze locatie zijn.',icon:'🚲',kind:'instruction',instruction:'Wacht hier. Ga verder wanneer de spelleiding het zegt, of zodra het 18u is.',points:0,lat:null,lng:null},
  {id:'bak',time:'',name:'One for the road',hint:'Volg vanaf de startlocatie het kompas. Wat je zoekt, ontdek je onderweg.',icon:'🎁',kind:'instruction',instruction:'Gevonden! Neem één flesje mee en laat alles netjes achter voor de volgende deelnemer.',points:10,lat:null,lng:null},
