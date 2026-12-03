@@ -2,7 +2,7 @@ create extension if not exists pgcrypto;
 
 create table if not exists public.game_runtime (
   id boolean primary key default true check (id),
-  locations jsonb not null default '{"start":null,"bak":null,"marijn":null,"kerk":{"lat":51.05626,"lng":5.38325},"swa":null,"terdolen":{"lat":51.06472,"lng":5.38833},"eikendreef":null,"eikendreef_hunt":null,"sporthal":null}'::jsonb,
+  locations jsonb not null default '{"start":{"lat":51.06092459217676,"lng":5.388069968507138},"bak":{"lat":51.059433200548426,"lng":5.388986841481111},"marijn":null,"kerk":{"lat":51.055910264920676,"lng":5.383995471811771},"swa":{"lat":51.05869408225439,"lng":5.383086309628383},"terdolen":{"lat":51.064842244289615,"lng":5.388253463744717},"eikendreef":{"lat":51.06243891908565,"lng":5.38663160720626},"eikendreef_hunt":{"lat":51.06257060543755,"lng":5.3858958401709245},"sporthal":null}'::jsonb,
   hunt_started_at timestamptz,
   hunt_winner_id uuid,
   updated_at timestamptz not null default now()
